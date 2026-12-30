@@ -2,22 +2,31 @@
 
 My daily Linux, Cloud, and DevOps learning log.
 
+### Day 6 - Dec 30, 2026
+- Read Ch. 0–2 of *Linux Fundamentals v2: Zero to Langkah 1*: WSL2 setup, terminal vs. shell, filesystem navigation.
+- Did the matching labs: built a practice sandbox, looked up flags in the man pages, practiced paths and file type checks.
+- Next: Ch. 3 (files, wildcards, text).
+
+### Day 5 - Dec 28, 2026
+- Theory only today.
+- Watched LabEx's Linux Journey 01 (*Getting Started with Linux*) and 02 (*Command Line for Beginners*).
+
 ### Day 4 - Dec 26, 2026
-- Completed Linux permissions (`chmod`), file ownership (`chown`), and user account management labs on LabEx.
-- Learned how octal permissions restrict file access and why administrative user tasks require `sudo`.
-- Next, I will finish the final challenge of Quick Start with Linux and begin the Linux for Noobs course.
+- Finished LabEx labs on permissions (`chmod`), ownership (`chown`), and user management.
+- Key takeaway: octal modes control file access, and user admin needs `sudo`.
+- Next: final Quick Start with Linux challenge, then Linux for Noobs.
 
 ### Day 3 - Dec 23, 2026
-- Completed labs 4–6 on LabEx covering file and directory management, reading file contents, and comparing files.
-- Practiced using commands like `mkdir`, `cp`, `mv`, `rm`, `cat`, and `diff` directly in the terminal.
-- Next, I will learn about Linux file permissions and ownership.
+- Finished LabEx labs 4–6: managing files and directories, reading and comparing files.
+- Practiced `mkdir`, `cp`, `mv`, `rm`, `cat`, `diff`.
+- Next: permissions and ownership.
 
 ### Day 2 - Dec 22, 2026
-- Started the Quick Start with Linux course on LabEx and completed the first 3 labs.
-- Learned basic terminal navigation (`pwd`, `cd`, `ls`), viewing user/group info (`id`, `groups`), and basic file operations.
-- Next, I will practice managing directories and comparing file contents.
+- Started LabEx's Quick Start with Linux, finished labs 1–3.
+- Covered navigation (`pwd`, `cd`, `ls`), user/group info (`id`, `groups`), and basic file ops.
+- Next: directories and file comparison.
 
 ### Day 1 - Dec 19, 2026
-- Installed Python, VS Code, Git, and WSL2 on Windows 10.
-- Cloned my `learning-log` repository and opened it in VS Code.
-- Ready to complete Phase 0!
+- Set up Python, VS Code, Git, and WSL2 on Windows 10.
+- Cloned my `learning-log` repo and opened it in VS Code.
+- Ready for Phase 0.
