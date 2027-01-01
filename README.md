@@ -2,6 +2,11 @@
 
 My daily Linux, Cloud, and DevOps learning log.
 
+### Day 7 - Jan 1, 2027
+- Practiced basic file operations in WSL2 using `cp`, `mv`, and `rm` for copying, moving, and removing files.
+- Utilized shell expansion techniques, including wildcards(`*`, `?`) and brace expansion (`{}`), to manage and create multiple files efficiently.
+- Understood the risks of destructive commands like `rm -rf` due to their irreversible file deletion in Linux.
+
 ### Day 6 - Dec 30, 2026
 - Read Ch. 0–2 of *Linux Fundamentals v2: Zero to Langkah 1*: WSL2 setup, terminal vs. shell, filesystem navigation.
 - Did the matching labs: built a practice sandbox, looked up flags in the man pages, practiced paths and file type checks.
