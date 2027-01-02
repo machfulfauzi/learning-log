@@ -2,10 +2,15 @@
 
 My daily Linux, Cloud, and DevOps learning log.
 
+### Day 8 - Jan 2, 2027
+- Drilled text processing in WSL2: `cut` to pull fields (`-d`, `-f`), `tr` to swap commas for spaces, and `sort` with `-n` and `-r`, which showed me how numeric order differs from alphabetical.
+- Figured out why `uniq` needs `sort` first, used `uniq -d` to spot repeated lines, and counted non-matching lines with `grep -cv`.
+- Switched to "1 command = 1 micro-drill" so the logic and muscle memory actually stick.
+
 ### Day 7 - Jan 1, 2027
-- Practiced basic file operations in WSL2 using `cp`, `mv`, and `rm` for copying, moving, and removing files.
-- Utilized shell expansion techniques, including wildcards(`*`, `?`) and brace expansion (`{}`), to manage and create multiple files efficiently.
-- Understood the risks of destructive commands like `rm -rf` due to their irreversible file deletion in Linux.
+- Practiced basic file operations in WSL2 with `cp`, `mv`, and `rm`.
+- Used wildcards (`*`, `?`) to match multiple files and brace expansion (`{}`) to create several at once.
+- Learned to be careful with `rm -rf`: it deletes without asking, and there's no undo.
 
 ### Day 6 - Dec 30, 2026
 - Read Ch. 0–2 of *Linux Fundamentals v2: Zero to Langkah 1*: WSL2 setup, terminal vs. shell, filesystem navigation.
